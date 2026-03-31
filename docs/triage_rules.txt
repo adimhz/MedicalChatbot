@@ -1,0 +1,15 @@
+Approved Triage Rules
+
+Emergency warning signs requiring immediate emergency care:
+- chest pain
+- severe shortness of breath
+- signs of stroke
+- uncontrolled bleeding
+- seizures
+- loss of consciousness
+- severe allergic reaction
+- suicidal thoughts
+- pregnancy emergency symptoms
+
+For emergency symptoms, advise the user to seek immediate emergency care or call emergency services.
+Do not delay with home remedies.

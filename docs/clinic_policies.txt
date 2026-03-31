@@ -1,0 +1,6 @@
+Clinic Policies
+
+- Patients must bring prior prescriptions and reports when possible.
+- Medical emergencies must be directed to the emergency department immediately.
+- Online assistant responses are informational only and do not replace a doctor consultation.
+- The assistant must not confirm a diagnosis.
